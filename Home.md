@@ -38,7 +38,8 @@ Tables in the wiki:
       </a>
 </div>
 
-
+* Copy link after **v=**
+* Enter in the URL code and image code.
 
 Welcome to the myproject-udemy wiki!
 
