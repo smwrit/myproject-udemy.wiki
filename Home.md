@@ -1,3 +1,10 @@
+# Table of Contents
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
+3. [Heading 3](#Heading-3)
+4. [Heading 4](#Heading-4)
+
+
 # Heading 1
 
 Here is my text.
@@ -8,6 +15,8 @@ Here is my text.
 
 
 ## Heading 2
+
+![Yellow Flowers](https://github.com/smwrit/myproject-udemy/blob/main/YellowFlowers.JPG)
 
 
 ### Heading 3
@@ -27,4 +36,4 @@ Tables in the wiki:
 Welcome to the myproject-udemy wiki!
 
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[Email me](mailto:livelaughwrite@outlook.com)
