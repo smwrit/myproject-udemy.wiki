@@ -1,5 +1,21 @@
 # Beginner’s Guide: Be Focused – Focus Timer for macOS
 
+***
+
+**Disclaimer**: This is a sample technical document for the purposes of Sandy Writtenhouse’s technical writing portfolio. Sandy is not affiliated with Xwavesoft, Be Focused – Focus Timer, or Apple. The document has not been authorized, sponsored, or approved by the aforementioned; it is solely an example.
+
+***
+
+## Table of Contents
+1. [What is Be Focused – Focus Timer?](#what-is-be-focused--focus-timer)
+2. [Open Be Focused on Mac](#open-be-focused-on-mac)
+3. [Start the Be Focused Timer](#start-the-be-focused-timer)
+4. [Pause and Resume the Be Focused Timer](#pause-and-resume-the-be-focused-timer)
+5. [View Your Be Focused Tasks](#view-your-be-focused-tasks)
+6. [Change the Be Focused Times and Intervals](#change-the-be-focused-times-and-intervals)
+7. [View the Be Focused Reports](#view-the-be-focused-reports)
+8. [Reference](#reference)
+
 ## What is Be Focused – Focus Timer?
 
 ### Summary
@@ -57,6 +73,10 @@ When you resume, you’ll see the timer resume and the icon turn from black to r
 
 You can pause the timer to perform a different task and then resume when you’re ready to continue. 
 
+
+| App Shortcut: Right-click the menu bar icon to pause the timer and then again to resume.|
+--- | 
+
 ## View Your Be Focused Tasks
 You can view both current and completed tasks in Be Focused. 
 
@@ -105,3 +125,14 @@ To view the reports, follow these steps:
 You can see all intervals, tasks, totals, and estimation errors from the time you begin using Be Focused.
 
 Use the reports for tracking tasks specific to clients for billing or to provide estimates on upcoming tasks based on previous ones.
+
+## Reference
+For additional information, support, or questions, please see the below.
+
+Be Focused on the Mac App Store: https://apps.apple.com/us/app/be-focused-focus-timer/id973134470
+
+Be Focused product support: https://xwavesoft.com/support.html
+
+Xwavesoft website: https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html
+
+Learn about the Pomodoro method of time management: https://en.wikipedia.org/wiki/Pomodoro_Technique
