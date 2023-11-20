@@ -1,9 +1,10 @@
 # Beginner’s Guide: Be Focused – Focus Timer for macOS
 
 ***
-
 **Disclaimer**: This is a sample technical document for the purposes of Sandy Writtenhouse’s technical writing portfolio. Sandy is not affiliated with Xwavesoft, Be Focused – Focus Timer, or Apple. The document has not been authorized, sponsored, or approved by the aforementioned; it is solely an example.
-
+***
+Be Focused version: 2.4<br>
+macOS version: 14.1.1
 ***
 
 ## Table of Contents
