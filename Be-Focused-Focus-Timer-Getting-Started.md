@@ -1,4 +1,4 @@
-# Beginner’s Guide for Using Be Focused – Focus Timer on macOS
+# Beginner’s Guide: Be Focused – Focus Timer on macOS
 
 ## What is Be Focused – Focus Timer?
 
