@@ -57,6 +57,22 @@ When you resume, you’ll see the timer resume and the icon turn from black to r
 
 You can pause the timer to perform a different task and then resume when you’re ready to continue. 
 
+## View Your Be Focused Tasks
+You can view both current and completed tasks in Be Focused. 
+
+**Prerequisites**: You must have Be Focused open, see the icon in the menu bar, and have at least one task to record.
+
+To see your tasks, follow these steps:
+1. Select the **Be Focused** icon in the menu bar to display the app window.
+2. Click the **Task List** button (list icon).
+3. Select the **To Do** tab to see current tasks or the **Done** tab to see completed tasks.
+4. Right-click a task and select **Show Details** to view all task information.
+5. Click **Back** on the bottom right to return to the timer window. 
+
+You can track your tasks and review the details such as activity type, due date, estimated and completed intervals, and notes.
+
+Use the built-in to-do feature for task management.
+
 ## Change the Be Focused Times and Intervals
 You can adjust the work, short break, long break, and target per day settings for different times and intervals.
 
@@ -73,8 +89,8 @@ You’ll see the updated durations and intervals as the defaults when you use th
 
 You may want to set a shorter work interval, longer break time, or target a different number of work intervals per day.
 
-## View the Reports
-Summary: Review the reports for your intervals, tasks, duration, and errored estimates.
+## View the Be Focused Reports
+Review the reports for your intervals, tasks, duration, and errored estimates.
 
 **Prerequisites**: You must have Be Focused open, see the icon in the menu bar, and have at least one activity to record.
 
