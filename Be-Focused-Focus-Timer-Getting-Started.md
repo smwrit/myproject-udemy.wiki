@@ -1,9 +1,9 @@
-# Beginner’s Guide: Be Focused – Focus Timer on macOS
+# Beginner’s Guide: Be Focused – Focus Timer for macOS
 
 ## What is Be Focused – Focus Timer?
 
 ### Summary
-The Be Focused – Focus Timer app for Mac allows you to set a duration to work on a task, break timers for both short and long breaks, and a target number of work intervals per day.
+The Be Focused – Focus Timer app for macOS allows you to set a duration to work on a task, break timers for both short and long breaks, and a target number of work intervals per day.
 
 ### Overview
 Be Focused – Focus Timer provides a robust feature set for timed task management or using the Pomodoro technique.
@@ -12,12 +12,12 @@ Be Focused – Focus Timer provides a robust feature set for timed task manageme
 * See both existing and completed tasks.
 * View reports for your work intervals, skipped intervals, completed tasks, total duration, and estimation errors.
 
-Example
+Download <a href="https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?mt=12">Be Focused – Focus Timer</a> from the Mac App Store for free. Note that advanced features are available via in-app purchase.
 
 ## Open Be Focused on Mac
 Before you can use Be Focused, you need to open the installed app on your Mac.
 
-**Prerequisites**: You must have <a href="https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?mt=12">Be Focused</a> downloaded from the Mac App Store.
+**Prerequisites**: You must have Be Focused downloaded from the Mac App Store.
 
 Launch Be Focused from the Applications folder one of these three ways:
 1. Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
