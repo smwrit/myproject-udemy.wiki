@@ -17,7 +17,7 @@ Example
 ## Open Be Focused on Mac
 Before you can use Be Focused, you need to open the installed app on your Mac.
 
-**Prerequisites**: You must have Be Focused downloaded from the Mac App Store.
+**Prerequisites**: You must have <a href="https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?mt=12">Be Focused</a> downloaded from the Mac App Store.
 
 Launch Be Focused from the Applications folder one of these three ways:
 1. Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
