@@ -14,7 +14,7 @@
 5. [View Your Be Focused Tasks](#view-your-be-focused-tasks)
 6. [Change the Be Focused Times and Intervals](#change-the-be-focused-times-and-intervals)
 7. [View the Be Focused Reports](#view-the-be-focused-reports)
-8. [Reference](#reference)
+8. [References](#references)
 
 ## What is Be Focused – Focus Timer?
 
@@ -126,7 +126,7 @@ You can see all intervals, tasks, totals, and estimation errors from the time yo
 
 Use the reports for tracking tasks specific to clients for billing or to provide estimates on upcoming tasks based on previous ones.
 
-## Reference
+## References
 For additional information, support, or questions, please see the below.
 
 Be Focused on the Mac App Store: https://apps.apple.com/us/app/be-focused-focus-timer/id973134470
