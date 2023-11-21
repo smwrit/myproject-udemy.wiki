@@ -38,8 +38,16 @@ Before you can use Be Focused, you need to open the installed app on your Mac.
 
 Launch Be Focused from the Applications folder one of these three ways:
 1. Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
+
+![Applications in the sidebar and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/1-Sidebar-Applications-BeFocused.jpg)
+
 2. With Finder active, select **Go** > **Applications** in the menu bar and double-click **Be Focused**.
+
+![Applications in the Go menu and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/2-Go-Applications-BeFocused.jpg)
+
 3. Select the **Applications** folder in the Dock and click **Be Focused**.
+
+![Be Focused selected in the Dock Applications folder](https://github.com/smwrit/myproject-udemy/blob/main/3-Dock-Applications-BeFocused.jpg)
 
 The Be Focused icon appears in the Mac menu bar. You will not see a specific app window until you click the menu bar icon.
 
@@ -53,7 +61,9 @@ To begin working on a task, start the Be Focused timer.
 To start the timer, follow these steps:
 1. Select the **Be Focused** icon in the menu bar.
 2. Enter a task name at the top.
-3. Click the **Play** button.
+3. Click the **Play** button (right-pointing arrow).
+
+![Be Focused with Play button](https://github.com/smwrit/myproject-udemy/blob/main/4-BeFocused-Play.jpg)
 
 You’ll see the countdown timer as the menu bar icon.
 
@@ -66,11 +76,13 @@ If you need to pause the work interval or break timer, you can do so and then re
 
 To pause and resume the timer, follow these steps:
 1. Select the **Be Focused** icon in the menu bar to display the app window.
-2. Click the **Pause** button in the window to temporarily pause the timer.
+2. Click the **Pause** button (double lines) in the window to temporarily pause the timer.
 3. To resume, select the **Be Focused** icon and click the **Play** button.
 
-When you pause the timer, you’ll see the countdown in the menu bar stop and the icon turn from red to black. 
-When you resume, you’ll see the timer resume and the icon turn from black to red.
+![Be Focused with Pause and Play buttons](https://github.com/smwrit/myproject-udemy/blob/main/5-BeFocused-Pause-Resume.jpg)
+
+When you pause the timer, you’ll see the countdown in the menu bar stop and the icon turn from red to black or white. 
+When you resume, you’ll see the timer resume and the icon turn from black or white to red.
 
 You can pause the timer to perform a different task and then resume when you’re ready to continue. 
 
@@ -86,8 +98,17 @@ You can view both current and completed tasks in Be Focused.
 To see your tasks, follow these steps:
 1. Select the **Be Focused** icon in the menu bar to display the app window.
 2. Click the **Task List** button (list icon).
+
+![Be Focused Task List button](https://github.com/smwrit/myproject-udemy/blob/main/6-BeFocused-Task-List-Button.jpg)
+
 3. Select the **To Do** tab to see current tasks or the **Done** tab to see completed tasks.
+
+![Be Focused To Do and Done tabs for tasks](https://github.com/smwrit/myproject-udemy/blob/main/7-BeFocused-Tasks.jpg)
+
 4. Right-click a task and select **Show Details** to view all task information.
+
+![Be Focused shortcut menu with Show Details selected](https://github.com/smwrit/myproject-udemy/blob/main/8-BeFocused-Task-Show-Details.jpg)
+
 5. Click **Back** on the bottom right to return to the timer window. 
 
 You can track your tasks and review the details such as activity type, due date, estimated and completed intervals, and notes.
@@ -102,8 +123,14 @@ You can adjust the work, short break, long break, and target per day settings fo
 To change the app settings, follow these steps:
 1. Select the **Be Focused** icon in the menu bar to display the app window.
 2. Click the **Options** button (gear icon) and choose **Settings**.
+
+![Be Focused menu with Settings selected](https://github.com/smwrit/myproject-udemy/blob/main/9-BeFocused-Settings.jpg)
+
 3. Select the **Intervals** tab.
 4. Use the drop-down list to the right of each activity to select the times and number of intervals.
+
+![Be Focused Settings Intervals tab](https://github.com/smwrit/myproject-udemy/blob/main/10-BeFocused-Settings-Intervals.jpg)
+
 5. Click the **X** in the top left corner to close the Settings.
 
 You’ll see the updated durations and intervals as the defaults when you use the app.
@@ -118,6 +145,9 @@ Review the reports for your intervals, tasks, duration, and errored estimates.
 To view the reports, follow these steps:
 1. Select the **Be Focused** icon in the menu bar to display the app window.
 2. Click the **Options** button (gear icon) and choose **Reports**.
+
+![Be Focused menu with Reports selected](https://github.com/smwrit/myproject-udemy/blob/main/11-BeFocused-Reports.jpg)
+
 3. Select the **Period** you want to view using the drop-down list on the right or enter the specific **Start date** and **End date** in the corresponding fields.
 4. Select either **Intervals** or **Hours** below Units.
 5. Optionally choose **All tasks** or a certain task below Task.
