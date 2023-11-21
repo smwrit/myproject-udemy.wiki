@@ -11,10 +11,10 @@ macOS version: 14.1.1
 1. [What is Be Focused – Focus Timer?](#what-is-be-focused--focus-timer)
 2. [Open Be Focused on Mac](#open-be-focused-on-mac)
 3. [Start the Be Focused Timer](#start-the-be-focused-timer)
-4. [Pause and Resume the Be Focused Timer](#pause-and-resume-the-be-focused-timer)
-5. [View Your Be Focused Tasks](#view-your-be-focused-tasks)
-6. [Change the Be Focused Times and Intervals](#change-the-be-focused-times-and-intervals)
-7. [View the Be Focused Reports](#view-the-be-focused-reports)
+4. [Pause and Resume the Timer](#pause-and-resume-the-timer)
+5. [View Your Tasks](#view-your-tasks)
+6. [Change the Times and Intervals](#change-the-times-and-intervals)
+7. [View the Reports](#view-the-reports)
 8. [References](#references)
 
 ## What is Be Focused – Focus Timer?
@@ -51,7 +51,7 @@ Launch Be Focused from the Applications folder one of these three ways:
 
 The Be Focused icon appears in the Mac menu bar. You will not see a specific app window until you click the menu bar icon.
 
-This condensed view allows you to work with other apps to complete your tasks while Be Focused remains in the menu bar.
+Example: This condensed view allows you to work with other apps to complete your tasks while Be Focused remains in the menu bar.
 
 ## Start the Be Focused Timer
 To begin working on a task, start the Be Focused timer.
@@ -67,9 +67,9 @@ To start the timer, follow these steps:
 
 You’ll see the countdown timer as the menu bar icon.
 
-You can work on the task you entered in the app window for the length of time set on the timer.
+Example: You can work on the task you entered in the app window for the length of time set on the timer.
 
-## Pause and Resume the Be Focused Timer
+## Pause and Resume the Timer
 If you need to pause the work interval or break timer, you can do so and then resume to continue.
 
 **Prerequisites**: You must have the Be Focused timer running.
@@ -84,13 +84,12 @@ To pause and resume the timer, follow these steps:
 When you pause the timer, you’ll see the countdown in the menu bar stop and the icon turn from red to black or white. 
 When you resume, you’ll see the timer resume and the icon turn from black or white to red.
 
-You can pause the timer to perform a different task and then resume when you’re ready to continue. 
-
-
 | App Shortcut: Right-click the menu bar icon to pause the timer and then again to resume.|
 --- | 
 
-## View Your Be Focused Tasks
+Example: You can pause the timer to perform a different task and then resume when you’re ready to continue. 
+
+## View Your Tasks
 You can view both current and completed tasks in Be Focused. 
 
 **Prerequisites**: You must have Be Focused open, see the icon in the menu bar, and have at least one task to record.
@@ -113,9 +112,9 @@ To see your tasks, follow these steps:
 
 You can track your tasks and review the details such as activity type, due date, estimated and completed intervals, and notes.
 
-Use the built-in to-do feature for task management.
+Example: Use the built-in to-do feature for task management.
 
-## Change the Be Focused Times and Intervals
+## Change the Times and Intervals
 You can adjust the work, short break, long break, and target per day settings for different times and intervals.
 
 **Prerequisites**: You must have Be Focused open and see the icon in the menu bar.
@@ -135,9 +134,9 @@ To change the app settings, follow these steps:
 
 You’ll see the updated durations and intervals as the defaults when you use the app.
 
-You may want to set a shorter work interval, longer break time, or target a different number of work intervals per day.
+Example: You may want to set a shorter work interval, longer break time, or target a different number of work intervals per day.
 
-## View the Be Focused Reports
+## View the Reports
 Review the reports for your intervals, tasks, duration, and errored estimates.
 
 **Prerequisites**: You must have Be Focused open, see the icon in the menu bar, and have at least one activity to record.
@@ -155,7 +154,7 @@ To view the reports, follow these steps:
 
 You can see all intervals, tasks, totals, and estimation errors from the time you begin using Be Focused.
 
-Use the reports for tracking tasks specific to clients for billing or to provide estimates on upcoming tasks based on previous ones.
+Example: Use the reports for tracking tasks specific to clients for billing or to provide estimates on upcoming tasks based on previous ones.
 
 ## References
 For additional information, support, or questions, please see the below.
