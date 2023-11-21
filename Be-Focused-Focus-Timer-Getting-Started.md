@@ -1,7 +1,7 @@
 # Beginner’s Guide: Be Focused – Focus Timer for macOS
 
 ***
-**Disclaimer**: This is a sample technical document for the purposes of Sandy Writtenhouse’s technical writing portfolio. Sandy is not affiliated with Xwavesoft, Be Focused – Focus Timer, or Apple. The document has not been authorized, sponsored, or approved by the aforementioned; it is solely an example.
+**Disclaimer**: This is a sample technical document for the purpose of Sandy Writtenhouse’s technical writing portfolio. Sandy is not affiliated with Xwavesoft, Be Focused – Focus Timer, or Apple. The document has not been authorized, sponsored, or approved by the aforementioned; it is solely an example.
 ***
 Be Focused version: 2.4<br>
 macOS version: 14.1.1
@@ -148,9 +148,21 @@ To view the reports, follow these steps:
 ![Be Focused menu with Reports selected](https://github.com/smwrit/myproject-udemy/blob/main/11-BeFocused-Reports.jpg)
 
 3. Select the **Period** you want to view using the drop-down list on the right or enter the specific **Start date** and **End date** in the corresponding fields.
+
+![Be Focused report timeframe](https://github.com/smwrit/myproject-udemy/blob/main/12-BeFocused-Report-Timeframe.jpg)
+
 4. Select either **Intervals** or **Hours** below Units.
+
+![Be Focused report Units](https://github.com/smwrit/myproject-udemy/blob/main/13-BeFocused-Report-Units.jpg)
+
 5. Optionally choose **All tasks** or a certain task below Task.
+
+![Be Focused report task selection](https://github.com/smwrit/myproject-udemy/blob/main/14-BeFocused-Report-Task.jpg)
+
 6. Use the **Graph** or **Chart** tab in the main section for the view you want.
+
+![Be Focused report tabs](https://github.com/smwrit/myproject-udemy/blob/main/15-BeFocused-Report-Tabs.jpg)
+
 
 You can see all intervals, tasks, totals, and estimation errors from the time you begin using Be Focused.
 
