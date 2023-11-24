@@ -43,5 +43,3 @@ Tables in the wiki:
 
 Welcome to the myproject-udemy wiki!
 
-
-[Email me](mailto:livelaughwrite@outlook.com)
