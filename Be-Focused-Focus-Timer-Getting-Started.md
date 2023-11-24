@@ -36,16 +36,16 @@ Before you can use Be Focused, you need to open the installed app on your Mac.
 
 **Prerequisites**: You must have Be Focused downloaded from the Mac App Store.
 
-Launch Be Focused from the Applications folder one of these three ways:
-1. Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
+Launch Be Focused from the Applications folder one of the following ways:
+* Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
 
 ![Applications in the sidebar and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/1-Sidebar-Applications-BeFocused.jpg)
 
-2. With Finder active, select **Go** > **Applications** in the menu bar and double-click **Be Focused**.
+* With Finder active, select **Go** > **Applications** in the menu bar and double-click **Be Focused**.
 
 ![Applications in the Go menu and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/2-Go-Applications-BeFocused.jpg)
 
-3. Select the **Applications** folder in the Dock and click **Be Focused**.
+* Select the **Applications** folder in the Dock and click **Be Focused**.
 
 ![Be Focused selected in the Dock Applications folder](https://github.com/smwrit/myproject-udemy/blob/main/3-Dock-Applications-BeFocused.jpg)
 
@@ -81,8 +81,8 @@ To pause and resume the timer, follow these steps:
 
 ![Be Focused with Pause and Play buttons](https://github.com/smwrit/myproject-udemy/blob/main/5-BeFocused-Pause-Resume.jpg)
 
-When you pause the timer, you’ll see the countdown in the menu bar stop and the icon turn from red to black or white. 
-When you resume, you’ll see the timer resume and the icon turn from black or white to red.
+* When you pause the timer, you’ll see the countdown in the menu bar stop and the icon turn from red to black or white. 
+* When you play the timer after pausing, you’ll see the timer resume and the icon turn from black or white to red.
 
 | App Shortcut: Right-click the menu bar icon to pause the timer and then again to resume.|
 --- | 
