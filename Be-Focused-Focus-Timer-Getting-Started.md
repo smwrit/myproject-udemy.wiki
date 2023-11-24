@@ -20,21 +20,21 @@ macOS version: 14.1.1
 ## What is Be Focused – Focus Timer?
 
 ### Summary
-The Be Focused – Focus Timer app for macOS allows you to set a duration to work on a task, break timers for both short and long breaks, and a target number of work intervals per day.
+The Be Focused – Focus Timer app for macOS allows you to set a duration to work on a task, break timers for both short and long breaks, a target number of work intervals per day, and task management.
 
 ### Overview
-Be Focused – Focus Timer provides a robust feature set for timed task management or using the Pomodoro technique.
+Be Focused – Focus Timer provides a robust feature set for timed task management or based on the Pomodoro technique.
 * Customize the work, break, and target times and intervals.
 * Label each task for which you set the timer 
 * See both existing and completed tasks.
-* View reports for your work intervals, skipped intervals, completed tasks, total duration, and estimation errors.
+* View reports for work intervals, skipped intervals, completed tasks, total duration, and estimation errors.
 
 Download <a href="https://apps.apple.com/us/app/be-focused-focus-timer/id973134470?mt=12">Be Focused – Focus Timer</a> from the Mac App Store for free. Note that advanced features are available via in-app purchase.
 
 ## Open Be Focused on Mac
 Before you can use Be Focused, you need to open the installed app on your Mac.
 
-**Prerequisites**: You must have Be Focused downloaded from the Mac App Store.
+**Prerequisites**: You must have downloaded Be Focused from the Mac App Store.
 
 Launch Be Focused from the Applications folder one of the following ways:
 * Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
@@ -54,7 +54,7 @@ The Be Focused icon appears in the Mac menu bar. You will not see a specific app
 Example: This condensed view allows you to work with other apps to complete your tasks while Be Focused remains in the menu bar.
 
 ## Start the Be Focused Timer
-To begin working on a task, start the Be Focused timer.
+To begin working on a timed task, start the Be Focused timer.
 
 **Prerequisites**: You must have Be Focused open and see the icon in the menu bar.
 
@@ -65,12 +65,12 @@ To start the timer, follow these steps:
 
 ![Be Focused with Play button](https://github.com/smwrit/myproject-udemy/blob/main/4-BeFocused-Play.jpg)
 
-You’ll see the countdown timer as the menu bar icon.
+You’ll see the menu bar icon become the countdown timer for your task.
 
 Example: You can work on the task you entered in the app window for the length of time set on the timer.
 
 ## Pause and Resume the Timer
-If you need to pause the work interval or break timer, you can do so and then resume to continue.
+If you need to pause the work interval , you can do so and then resume to continue the timer.
 
 **Prerequisites**: You must have the Be Focused timer running.
 
@@ -100,7 +100,7 @@ To see your tasks, follow these steps:
 
 ![Be Focused Task List button](https://github.com/smwrit/myproject-udemy/blob/main/6-BeFocused-Task-List-Button.jpg)
 
-3. Select the **To Do** tab to see current tasks or the **Done** tab to see completed tasks.
+3. Select the **To Do** tab to see current tasks and the **Done** tab to see completed tasks.
 
 ![Be Focused To Do and Done tabs for tasks](https://github.com/smwrit/myproject-udemy/blob/main/7-BeFocused-Tasks.jpg)
 
@@ -169,7 +169,7 @@ You can see all intervals, tasks, totals, and estimation errors from the time yo
 Example: Use the reports for tracking tasks specific to clients for billing or to provide estimates on upcoming tasks based on previous ones.
 
 ## References
-For additional information, support, or questions, please see the below.
+For additional information, support, or questions, please see the references below.
 
 Be Focused on the Mac App Store: https://apps.apple.com/us/app/be-focused-focus-timer/id973134470
 
