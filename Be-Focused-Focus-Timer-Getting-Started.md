@@ -39,15 +39,15 @@ Before you can use Be Focused, you need to open the installed app on your Mac.
 Launch Be Focused from the Applications folder one of the following ways:
 * Open **Finder**, select **Applications** in the sidebar, and double-click **Be Focused**.
 
-![Applications in the sidebar and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/1-Sidebar-Applications-BeFocused.jpg)
+![Applications in the sidebar and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/1-Sidebar-Applications-BeFocused-Blur.jpg)
 
 * With Finder active, select **Go** > **Applications** in the menu bar and double-click **Be Focused**.
 
-![Applications in the Go menu and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/2-Go-Applications-BeFocused.jpg)
+![Applications in the Go menu and Be Focused selected](https://github.com/smwrit/myproject-udemy/blob/main/2-Go-Applications-BeFocused-Blur.jpg)
 
 * Select the **Applications** folder in the Dock and click **Be Focused**.
 
-![Be Focused selected in the Dock Applications folder](https://github.com/smwrit/myproject-udemy/blob/main/3-Dock-Applications-BeFocused.jpg)
+![Be Focused selected in the Dock Applications folder](https://github.com/smwrit/myproject-udemy/blob/main/3-Dock-Applications-BeFocused-Blur.jpg)
 
 The Be Focused icon appears in the Mac menu bar. You will not see a specific app window until you click the menu bar icon.
 
@@ -92,7 +92,10 @@ Example: You can pause the timer to perform a different task and then resume whe
 ## View Your Tasks
 You can view both current and completed tasks in Be Focused. 
 
-**Prerequisites**: You must have Be Focused open, see the icon in the menu bar, and have at least one task to record.
+**Prerequisites**: 
+* You have Be Focused open. 
+* You see the icon in the menu bar. 
+* You have at least one task to record.
 
 To see your tasks, follow these steps:
 1. Select the **Be Focused** icon in the menu bar to display the app window.
@@ -134,12 +137,15 @@ To change the app settings, follow these steps:
 
 You’ll see the updated durations and intervals as the defaults when you use the app.
 
-Example: You may want to set a shorter work interval, longer break time, or target a different number of work intervals per day.
+Example: Change the work interval duration from 25 minutes to 20 minutes, long break from 15 minutes to 20 minutes, or the work intervals from 10 to 7 per day.
 
 ## View the Reports
 Review the reports for your intervals, tasks, duration, and errored estimates.
 
-**Prerequisites**: You must have Be Focused open, see the icon in the menu bar, and have at least one activity to record.
+**Prerequisites**:
+* You have Be Focused open. 
+* You see the icon in the menu bar. 
+* You have at least one activity to record.
 
 To view the reports, follow these steps:
 1. Select the **Be Focused** icon in the menu bar to display the app window.
